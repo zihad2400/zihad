@@ -52,7 +52,7 @@ export default function Footer() {
           <div className="flex gap-5">
             {[
               { icon: <FaGithub />, link: "https://github.com/zihad2400" },
-              { icon: <FaLinkedin />, link: "www.linkedin.com/in/zihad2004" },
+              { icon: <FaLinkedin />, link: "https://www.linkedin.com/in/zihad2004/" },
               { icon: <FaTwitter />, link: "#" },
               { icon: <FaFacebook />, link: "https://www.facebook.com/zihad2004" },
             ].map((social, idx) => (
